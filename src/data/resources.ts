@@ -22,7 +22,7 @@ export interface Resource {
   featured?: boolean
 }
 
-export const sourceReviewedAt = "2026-10-17"
+export const sourceReviewedAt = "2026-12-11"
 
 export const categories: Category[] = [
   { id: "hosting", icon: "cloud-computing", name: { en: "Hosting & deploy", es: "Hosting y deploy" } },
@@ -94,6 +94,7 @@ const pricingUrls: Record<string, string> = {
   "Tally": "https://tally.so/pricing",
   "Web3Forms": "https://web3forms.com/pricing",
   "BootForm": "https://bootform.com/pricing",
+  "VeratekForm": "https://veratekform.com/en/pricing",
   "Sentry": "https://sentry.io/pricing/",
   "Better Stack": "https://betterstack.com/pricing",
   "Grafana Cloud": "https://grafana.com/pricing/",
@@ -255,6 +256,7 @@ const resourceCatalog: Omit<Resource, "slug" | "pricingUrl" | "freeTier" | "acce
   { name: "Tally", url: "https://tally.so", category: "email", tags: ["forms", "no-code", "surveys"], description: { en: "Create flexible forms and surveys with a generous free plan.", es: "Crea formularios y encuestas flexibles con un plan gratuito generoso." } },
   { name: "Web3Forms", url: "https://web3forms.com", category: "email", tags: ["forms", "api", "static"], description: { en: "Receive static-site form submissions directly in your inbox through an API.", es: "Recibe formularios de sitios estáticos en tu email mediante una API." } },
   { name: "BootForm", url: "https://bootform.com", category: "email", tags: ["forms", "static", "mcp"], description: { en: "Form backend for static sites: point a form at a URL, and an MCP server lets AI agents set forms up.", es: "Backend de formularios para sitios estáticos: apunta un formulario a una URL, y un servidor MCP permite a agentes de IA configurarlos." } },
+  { name: "VeratekForm", url: "https://veratekform.com", category: "email", tags: ["forms", "static", "webhooks"], description: { en: "VeratekForm is a serverless form backend for websites and web applications. Receive and manage HTML form submissions without building your own backend, with spam protection, email notifications and integrations.", es: "VeratekForm es un backend serverless para formularios de sitios web y aplicaciones web. Recibe y gestiona envíos de formularios HTML sin desarrollar tu propio backend, con protección antispam, notificaciones por email e integraciones." } },
   { name: "Plunk", url: "https://useplunk.com", faviconFile: "useplunk.com.png", category: "email", tags: ["transactional", "marketing", "aws-ses"], description: { en: "Open-source transactional and marketing email platform built directly on top of AWS SES.", es: "Plataforma open source para emails transaccionales y de marketing construida sobre AWS SES." } },
   { name: "Courier", url: "https://www.courier.com", faviconFile: "courier.com.png", category: "email", tags: ["notifications", "multi-channel", "inbox"], description: { en: "Multi-channel notification API unifying email, SMS, push notifications, and in-app inboxes.", es: "API de notificaciones multicanal que unifica email, SMS, notificaciones push y buzones in-app." } },
   { name: "Loops", url: "https://loops.so", faviconFile: "loops.so.png", category: "email", tags: ["saas", "transactional", "marketing"], description: { en: "Modern email platform designed for SaaS companies combining transactional emails and automated campaigns.", es: "Plataforma de email moderna para empresas SaaS que combina emails transaccionales y campañas automatizadas." } },
